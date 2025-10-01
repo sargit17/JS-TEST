@@ -1,0 +1,1 @@
+document.write("This testing message of extenal JS")

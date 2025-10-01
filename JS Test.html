@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JAVASCRIPT</title>
+
+        <meta name="viewport" content="width-device-width,initial-scale=1">
+       <!-- <link rel="stylesheet" href="css/bootstrap.min.css">-->
+
+        <script type="text/javascript">
+            document.write("This is a test message of JS in head")
+        </script>
+
+    </head>
+    <body>
+        <div class="container">
+        <h1>This is JavaScript</h1>
+        <p>On the Insert tab, the galleries include items that are designed to coordinate with the overall look of your document. You can use these
+            galleries to insert tables, headers, footers, lists, cover pages, and other document building blocks. When you create pictures, charts, or diagrams,
+             they also coordinate with your current document look.</p>
+
+            <script type="text/javascript">
+
+                document.write("This is a test message of JS")
+                document.write("<br><br>")
+                document.write("<h1>This is a test message of JS</h1>")
+                document.write("<br>")
+                document.writeln("<p>Hi Hello Lila Bbc </p>")
+                
+                var x=100;
+                var y=200;
+                var tot=x+y;
+
+                document.writeln(tot)
+                document.writeln("<br>")
+
+                document.writeln("<b>The Total is</b> "+tot)
+                document.writeln("<br>")
+                
+                document.writeln("<b>The Total is "+tot+"</b>")
+
+                if(tot>100)
+                {
+                    document.write("<br><br>You got success")
+                }
+                else
+                {
+                    document.write("<br><br>You are failure")
+                }
+
+            </script>
+
+            <script type="text/javascript">
+                document.writeln("<br><br>")
+
+                var a=1;
+                while(a<=10)
+                {
+                    document.write("Say Hello");
+                    document.writeln(a+"<br>");
+                    a++;
+                }
+
+            </script>
+
+                <script type="text/javascript">
+                    document.writeln("<br><br>")
+
+                    var a=1;
+                    document.write("<table border=1 width=400 align=center bgcolor=red>");
+
+                    while(a<=10)
+                    {
+                        document.write("<tr><td>This is table row</td><tr>");
+                        
+                        a++;
+                    }
+                    document.write("</table>");
+
+                </script>
+                
+
+            <script type="text/javascript">
+                document.writeln("<br><br>")
+
+                var a=1;
+                document.write("<table border=1 width=400 align=center>");
+
+                while(a<=10)
+                {
+                    if(a%2==1)
+                    {
+                        document.write("<tr bgcolor=yellow><td>This is table row</td><tr>");
+                    }
+                    else
+                    {
+                        document.write("<tr bgcolor=cyan><td>This is table row</td><tr>");
+                    }
+                    
+                    a++;
+                }
+                document.write("</table>");
+
+            </script>
+
+        </div>
+
+        <!--<script type="text/javascript" src="myjavascript.js"></script>-->
+        <!--external JS-->
+        
+    </body>
+
+</html>

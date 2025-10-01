@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS Form</title>
+
+        <script type="text/javascript">
+
+            function calc()
+            {
+              var m1=parseInt(myform.mk1.value);
+              var m2=parseInt(myform.mk2.value);
+              var m3=parseInt(myform.mk3.value);
+
+              if(myform.mk1.value=="")
+              {
+                alert("Please Enter 1st subject Marks");
+              }
+              else if(myform.mk2.value=="")
+              {
+                alert("Please Enter 2nd subject Marks");
+              }
+              else if(myform.mk3.value=="")
+              {
+                alert("Please Enter 3rd subject Marks");
+              }
+              else if(!myform.mk1.value.match(/^\d+/))
+              {
+                alert("Please Enter Numeric value in 1st subject Marks!");
+              }
+              else if(!myform.mk2.value.match(/^\d+/))
+              {
+                alert("Please Enter Numeric value in 2nd subject Marks!");
+              }
+              else if(!myform.mk3.value.match(/^\d+/))
+              {
+                alert("Please Enter Numeric value in 3rd subject Marks!");
+              }
+              else
+              {
+
+              var tot=m1+m2+m3;
+              
+
+              var avg=tot/3;
+                if(avg>=50)
+                    {
+                        var result="PASS";
+                    }
+                    else
+                    {
+                        var result="FAIL";
+                    }
+
+                    //return avg;
+                    //return result;
+                    
+
+                    
+
+                    var abc=100;
+
+                    
+
+
+                //document.write("The Total Marks is :- "+tot);
+                //document.write("<br><br>The Average is :- "+avg.toFixed(2));
+                //document.write("<br><br>The Result is :- "+result);
+
+                var s="<br><br>Total"+tot+"<br>Average"+avg+"<br>Result"+result+"<br>";
+                s+=abc;
+
+                document.getElementById("show").innerHTML=s;
+
+
+              }
+              
+            }
+
+            function cls()
+            {
+                myform.mk1.value="";
+                myform.mk2.value="";
+                myform.mk3.value="";
+            }
+
+        </script>
+
+    </head>
+    <body>
+        <h1>Form JS Testing</h1>
+
+        <form name="myform">
+
+            <table border="0" width="400">
+                
+                <tr>
+                    <td>First subject marks</td>
+                    <td><input type="text" name="mk1" id="a1"></td>
+                </tr>
+
+                <tr>
+                    <td>Second subject marks</td>
+                    <td><input type="text" name="mk2" id="a2"></td>
+                </tr>
+
+                <tr>
+                    <td>Third subject marks</td>
+                    <td><input type="text" name="mk3" id="a3"></td>
+                </tr>
+
+                <tr>
+                   
+                </tr>
+
+                <tr>
+                    <td><input type="button" name="b1" value="Find" onclick="calc()"></td>
+                    <td><input type="button" name="b2" value="Clear" onclick="cls()"></td>
+                </tr>
+
+            </table>
+
+
+        </form>
+
+        <div id="show">
+          <script type="text/javascript">
+                document.write("The Total Marks is :- "+tot);
+                document.write("<br><br>The Average is :- "+avg.toFixed(2));
+                document.write("<br><br>The Result is :- "+result);
+          </script>
+        </div>
+
+       
+
+    </body>
+</html>

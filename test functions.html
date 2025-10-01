@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions</title>
+        
+        <script type="text/javascript">
+            function max(x,y){
+                var ans;
+
+                if(x>y)
+                {
+                    ans=x;
+                }
+                else
+                {
+                    ans=y;
+                }
+
+                return ans;
+            }
+
+            function min(x,y){
+                var ans;
+
+                if(x<y)
+                {
+                    ans=x;
+                }
+                else
+                {
+                    ans=y;
+                }
+
+                return ans;
+            }
+        </script>
+
+    </head>
+    <body>
+
+        <h1>Testing JS Function</h1>
+
+        <script type="text/javascript">
+            var a=100, b=200;
+            var c=max(a,b);
+
+            var d=min(a,b);
+
+            document.write("<br>The Maximum is - "+c);
+            document.write("<br>The Maximum is - "+max(a,b));
+            document.write("<br>The Maximum is - "+max(400,500));
+
+            document.write("<br><br>The Minimum is - "+d);
+            document.write("<br>The Minimum is - "+min(a,b));
+            document.write("<br>The Minimum is - "+min(400,500));
+
+
+
+        </script>
+
+        <script type="text/javascript">
+
+            alert("Welcome To JS");
+            //alert("Welcome To JS");
+
+            var a=prompt("Please Enter a Number: ");
+            var b=prompt("Please Enter 2nd Number: ");
+
+            var c=max(a,b);
+
+            var d=min(a,b);
+
+            document.write("<br><br>The Maximum is - "+c);
+            document.write("<br>The Maximum is - "+max(a,b));
+            document.write("<br>The Maximum is - "+max(400,500));
+
+            document.write("<br><br>The Minimum is - "+d);
+            document.write("<br>The Minimum is - "+min(a,b));
+            document.write("<br>The Minimum is - "+min(400,500));
+
+
+
+        </script>
+
+
+
+    </body>
+</html>
